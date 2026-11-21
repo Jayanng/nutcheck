@@ -96,7 +96,7 @@ See LIMITS.md for the full list. In short: the residue screen is V1 only (V2 and
 
 ## What's honest
 
-Real: the checker runs on real tokens against real mints. The Clean sample is a real 21-sat token from the live testnut.cashu.exchange mint, checked live. The colliding-residue finding is real and filed as cashu.me issue 629, which is open. The NUT-13 vulnerability was disclosed on 10 January 2026. 292 tests pass. Run `npm run prove` to recompute every headline number with its limit beside it. `@nutcheck/core` 0.1.0 is published on npm, install it with `npm install @nutcheck/core`.
+Real: the checker runs on real tokens against real mints. The Clean sample is a real 21-sat token from the live testnut.cashu.exchange mint, checked live. The colliding-residue finding is real and filed as cashu.me issue 629, which is open. The NUT-13 vulnerability was disclosed on 10 January 2026. 293 tests pass. Run `npm run prove` to recompute every headline number with its limit beside it. `@nutcheck/core` 0.1.0 is published on npm, install it with `npm install @nutcheck/core`.
 
 Demo only: the other seven samples are synthetic tokens with simulated mint answers. Each one is labeled as a demo on the page. They show states (collision, spent, unreachable, partial DLEQ) that cannot be reproduced on demand from a live mint.
 
